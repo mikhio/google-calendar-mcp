@@ -1,0 +1,15 @@
+# Credentials / secrets — NEVER commit
+*.json
+.env
+.env.*
+credentials*
+*service-account*
+*-secret*
+*.pem
+*.key
+token*
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
